@@ -16,6 +16,8 @@
 
 Callback records your screen in the background, keeping only the last few seconds in memory, and listens to your mic and the game. When it hears a reaction (laughing, screaming, cheering, crying or yelling), it saves a clip of that moment: the seconds before it and the seconds after. Press Alt+F9 to save one yourself. Clips keep your mic and the game on separate sound tracks, plus a mix of both. Drop in your clips or any other recordings (OBS files with separate mic tracks included) and Callback finds the best moments and puts them together as a montage you can edit: trim, split, speed, volume, transitions, color, crop, zoom and position, text, word-by-word captions, music, and wide, tall or square video. If you record two screens at once, it shows the one with the game. Everything runs on your PC: recording uses your graphics card's video encoder, the sound recognition runs offline, and nothing is uploaded.
 
+[![Watch on YouTube](https://img.youtube.com/vi/3tDQCE0YM0Q/hqdefault.jpg)](https://www.youtube.com/watch?v=3tDQCE0YM0Q)
+
 ## Features
 
 A clipper that listens, a montage maker and a video editor in one app.
